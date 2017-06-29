@@ -47,3 +47,6 @@ During a meeting, if you disagree with someone, try to at first have a look at p
 
 ## Collective Intelligence
 Try to bring collective intelligence one step further among you and your colleagues. Contribute your ideas, suggest new "tips of the day", provide feedback. Let's get better in getting better!
+
+## Four sheets
+When planning something, give using the four colored sheets a try (clarification, ideas, planning, doing). 
