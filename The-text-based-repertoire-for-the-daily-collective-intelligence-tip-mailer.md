@@ -1,4 +1,4 @@
-# Any suggestion is welcome! Feel free to add and edit!
+Any suggestion is welcome! Feel free to add and edit!
 
 ## Be a chicken
 Participate in a meeting, without being a required participant and without actively contributing
