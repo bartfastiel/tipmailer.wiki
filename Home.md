@@ -28,7 +28,7 @@ In a meeting, try to quickly write down all ideas that everyone has quickly on a
 Before a meeting, grab a paper (or text editor) and write down all "pending stuff" (todos, questions, ideas) and put them aside for to be fully concentrated on the meeting's topic.
 
 ## Radical Candor
-Share your honest feedback to someone. Do it for to help him, because you care about him.
+Share your honest feedback to someone. Do it to help the person, because you care.
 
 ## Positive Feedback
 Go to someone that does a great job, and tell him, that he does a great job.
